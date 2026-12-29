@@ -1,0 +1,11 @@
+opencv-python
+mediapipe
+numpy
+pynput
+pycaw
+comtypes
+screen-brightness-control
+uiautomation
+torch
+transformers
+pillow

@@ -1,0 +1,27 @@
+{
+  "NAV": {
+    "SWIPE_RIGHT": { "label": "Next Tab", "action": "ctrl+tab" },
+    "SWIPE_LEFT": { "label": "Prev Tab", "action": "ctrl+shift+tab" },
+    "SWIPE_UP": { "label": "Maximize", "action": "win+up" },
+    "SWIPE_DOWN": { "label": "Minimize", "action": "win+down" },
+    "PEACE": { "label": "Switch App", "action": "alt+tab" },
+    "OK": { "label": "New Tab", "action": "ctrl+t" },
+    "THUMBS_DOWN": { "label": "Close Tab", "action": "ctrl+w" },
+    "FIST": { "label": "Show Desktop", "action": "win+d" }
+  },
+  "MEDIA": {
+    "THUMBS_UP": { "label": "Play / Pause", "action": "media_play_pause" },
+    "FIST": { "label": "Mute / Unmute", "action": "audio_mute_toggle" },
+    "SWIPE_RIGHT": { "label": "Seek +5s", "action": "right" },
+    "SWIPE_LEFT": { "label": "Seek -5s", "action": "left" },
+    "PEACE": { "label": "Next Track", "action": "media_next" },
+    "THREE": { "label": "Prev Track", "action": "media_previous" },
+    "OK": { "label": "Fullscreen", "action": "f" }
+  },
+  "CURSOR": {
+    "THUMBS_UP": { "label": "Undo", "action": "ctrl+z" },
+    "OK": { "label": "Copy", "action": "ctrl+c" },
+    "THREE": { "label": "Paste", "action": "ctrl+v" },
+    "THUMBS_DOWN": { "label": "Screenshot", "action": "win+shift+s" }
+  }
+}
